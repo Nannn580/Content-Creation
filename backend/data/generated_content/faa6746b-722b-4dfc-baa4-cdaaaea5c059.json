@@ -1,0 +1,28 @@
+{
+  "overview": "Content generation failed. Reason: HTTP error 500 from Ollama: llama runner process has terminated: %!w(<nil>)",
+  "steps": [
+    {
+      "step": 1,
+      "title": "Check setup",
+      "description": "HTTP error 500 from Ollama: llama runner process has terminated: %!w(<nil>)"
+    }
+  ],
+  "flowchart": {
+    "nodes": [
+      {
+        "id": "1",
+        "label": "Error"
+      }
+    ],
+    "edges": []
+  },
+  "key_concepts": [
+    "Setup",
+    "Ollama",
+    "minimax-m2:cloud"
+  ],
+  "summary": "HTTP error 500 from Ollama: llama runner process has terminated: %!w(<nil>)",
+  "topic_id": 10,
+  "query": "tell me about pyhton",
+  "lang": "en"
+}

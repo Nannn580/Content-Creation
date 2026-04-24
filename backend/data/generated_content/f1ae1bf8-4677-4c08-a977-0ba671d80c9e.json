@@ -1,0 +1,117 @@
+{
+  "overview": "This comprehensive content explains the Machine Learning courses. A thorough understanding of what these courses are about, why they matter, and what the user will learn is crucial for success in this field.",
+  "steps": [
+    {
+      "step": 1,
+      "title": "Descriptive step title in English",
+      "description": "A comprehensive, detailed explanation with context, real-world examples, practical applications, and actionable advice. Include 'why' this step matters in English. (200+ words)"
+    },
+    {
+      "step": 2,
+      "title": "Descriptive step title in English",
+      "description": "Comprehensive, detailed explanation with context, real-world examples, practical applications, and actionable advice. Include 'why' this step matters in English. (200+ words)"
+    },
+    {
+      "step": 3,
+      "title": "Descriptive step title in English",
+      "description": "Comprehensive, detailed explanation with context, real-world examples, practical applications, and actionable advice. Include 'why' this step matters in English. (200+ words)"
+    },
+    {
+      "step": 4,
+      "title": "Descriptive step title in English",
+      "description": "Comprehensive, detailed explanation with context, real-world examples, practical applications, and actionable advice. Include 'why' this step matters in English. (200+ words)"
+    },
+    {
+      "step": 5,
+      "title": "Descriptive step title in English",
+      "description": "Comprehensive, detailed explanation with context, real-world examples, practical applications, and actionable advice. Include 'why' this step matters in English. (200+ words)"
+    }
+  ],
+  "flowchart": {
+    "nodes": [
+      {
+        "id": "start",
+        "label": "Start: Understanding the fundamentals of Machine Learning",
+        "position": null
+      },
+      {
+        "id": "node1",
+        "label": "Foundation concept and basics",
+        "position": null
+      },
+      {
+        "id": "node2",
+        "label": "Core principles and theory",
+        "position": null
+      },
+      {
+        "id": "node3",
+        "label": "Practical application and tools",
+        "position": null
+      },
+      {
+        "id": "node4",
+        "label": "Advanced techniques and specialization",
+        "position": null
+      },
+      {
+        "id": "node5",
+        "label": "Real-world projects and portfolio building",
+        "position": null
+      },
+      {
+        "id": "node6",
+        "label": "Career and mastery path",
+        "position": null
+      }
+    ],
+    "edges": [
+      {
+        "from": "start",
+        "to": "node1",
+        "label": ""
+      },
+      {
+        "from": "node1",
+        "to": "node2",
+        "label": ""
+      },
+      {
+        "from": "node2",
+        "to": "node3",
+        "label": ""
+      },
+      {
+        "from": "node3",
+        "to": "node4",
+        "label": ""
+      },
+      {
+        "from": "node4",
+        "to": "node5",
+        "label": ""
+      },
+      {
+        "from": "node5",
+        "to": "node6",
+        "label": ""
+      },
+      {
+        "from": "node6",
+        "to": "end",
+        "label": ""
+      }
+    ]
+  },
+  "key_concepts": [
+    "Fundamental concept 1 with brief 1-2 sentence explanation in English",
+    "Important concept 2 with brief 1-2 sentence explanation in English",
+    "Critical concept 3 with brief 1-2 sentence explanation in English",
+    "Advanced concept 4 with brief 1-2 sentence explanation in English",
+    "Practical application concept 5 with brief 1-2 sentence explanation in English"
+  ],
+  "summary": "The Machine Learning courses are designed for anyone looking to learn how machine learning can solve real-world problems and impact their career. The course aims to give users a thorough understanding of the basics, critical concepts, advanced techniques, practical applications, and career and mastery path that will equip them with the necessary skills and knowledge for success in this field.",
+  "topic_id": 21,
+  "query": "explain the Machine Learning Courses  and show me the flow chart of the learning of course",
+  "lang": "en"
+}

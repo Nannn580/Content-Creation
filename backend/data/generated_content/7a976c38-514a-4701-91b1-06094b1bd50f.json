@@ -1,0 +1,28 @@
+{
+  "overview": "Content generation failed. Reason: Ollama model 'mistral' is not available. Run: ollama pull mistral",
+  "steps": [
+    {
+      "step": 1,
+      "title": "Check setup",
+      "description": "Ollama model 'mistral' is not available. Run: ollama pull mistral"
+    }
+  ],
+  "flowchart": {
+    "nodes": [
+      {
+        "id": "1",
+        "label": "Error"
+      }
+    ],
+    "edges": []
+  },
+  "key_concepts": [
+    "Setup",
+    "Ollama",
+    "minimax-m2:cloud"
+  ],
+  "summary": "Ollama model 'mistral' is not available. Run: ollama pull mistral",
+  "topic_id": 9,
+  "query": "intro to python",
+  "lang": "en"
+}

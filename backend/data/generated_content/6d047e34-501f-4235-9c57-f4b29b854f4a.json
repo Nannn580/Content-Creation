@@ -1,0 +1,74 @@
+{
+  "overview": "A clear 3-4 sentence explanation of the concept.",
+  "steps": [
+    {
+      "step": 1,
+      "title": "Step title in English",
+      "description": "Detailed explanation with examples, action items, or practical advice in English."
+    },
+    {
+      "step": 2,
+      "title": "Step title in English",
+      "description": "Detailed explanation with examples, action items, or practical advice in English."
+    },
+    {
+      "step": 3,
+      "title": "Step title in English",
+      "description": "Detailed explanation with examples, action items, or practical advice in English."
+    },
+    {
+      "step": 4,
+      "title": "Step title in English",
+      "description": "Detailed explanation with examples, action items, or practical advice in English"
+    }
+  ],
+  "flowchart": {
+    "nodes": [
+      {
+        "id": "1",
+        "label": "Explanation",
+        "position": null
+      },
+      {
+        "id": "2",
+        "label": "Action Items",
+        "position": null
+      },
+      {
+        "id": "3",
+        "label": "Practical Advice",
+        "position": null
+      },
+      {
+        "id": "4",
+        "label": "End",
+        "position": null
+      }
+    ],
+    "edges": [
+      {
+        "from": "1",
+        "to": "2",
+        "label": ""
+      },
+      {
+        "from": "2",
+        "to": "3",
+        "label": ""
+      },
+      {
+        "from": "3",
+        "to": "4",
+        "label": ""
+      }
+    ]
+  },
+  "key_concepts": [
+    "concept in English",
+    "example and action items"
+  ],
+  "summary": "One paragraph conclusion that summarizes the main idea and key steps.",
+  "topic_id": 20,
+  "query": "explain the ML courses",
+  "lang": "en"
+}

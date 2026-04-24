@@ -1,0 +1,28 @@
+{
+  "overview": "Content generation failed. Reason: HTTP error 404 from Ollama.",
+  "steps": [
+    {
+      "step": 1,
+      "title": "Check setup",
+      "description": "HTTP error 404 from Ollama."
+    }
+  ],
+  "flowchart": {
+    "nodes": [
+      {
+        "id": "1",
+        "label": "Error"
+      }
+    ],
+    "edges": []
+  },
+  "key_concepts": [
+    "Setup",
+    "Ollama",
+    "minimax-m2:cloud"
+  ],
+  "summary": "HTTP error 404 from Ollama.",
+  "topic_id": 8,
+  "query": "intro to python",
+  "lang": "en"
+}
